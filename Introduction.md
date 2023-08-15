@@ -4,10 +4,12 @@ Provides services that support `http` `tcp` `grpc` injection mechanism
  * grpc: Based on `grpc` implementation
  * tcp/websocket: Based on `zinx` implementation
 
-## nsorm
-nosql orm framework
+## orm
+### nosql orm framework
 * mongodb: Provides basic adapter for mongodb
 * mock: Provides mock implementation (TODO)
+### sql orm
+ * [gorm](https://github.com/go-gorm/gorm)
 ## mq
 messageQueue basic adapter
 * nats: Provides basic adapter for nats
