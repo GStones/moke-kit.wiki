@@ -1,8 +1,8 @@
 ## server
-Provides services that support `http` `tcp` `grpc` injection mechanism
- * http: Based on grpc-gateway proxy implementation
- * grpc: Based on `grpc` implementation
- * tcp/websocket: Based on `zinx` implementation
+Provides services that support `http` `tcp`  `websocket`  `grpc` injection mechanism
+ * http: Based on [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) proxy implementation
+ * grpc: Based on [grpc](https://github.com/grpc/grpc-go) implementation
+ * tcp/websocket: Based on [zinx](https://github.com/aceld/zinx) implementation
 
 ## orm
 ### nosql orm framework
@@ -12,7 +12,7 @@ Provides services that support `http` `tcp` `grpc` injection mechanism
  * [gorm](https://github.com/go-gorm/gorm)
 ## mq
 messageQueue basic adapter
-* nats: Provides basic adapter for nats
+* [nats](https://nats.io/): Provides basic adapter for nats
 * kafka: Provides basic adapter for kafka (TODO)
 * rabbitmq: Provides basic adapter for rabbitmq (TODO)
 * mock: Provides mock implementation (TODO)
@@ -24,7 +24,7 @@ Manage the startup and shutdown of all modules
 ## tracing(TODO)
 Provide basic tracing support
 ## logging
-Provide `uber/zap` basic logging support
+Provide [uber/zap](https://github.com/uber-go/zap) basic logging support
 
 ## demo 
   An example for moke-kits
