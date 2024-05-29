@@ -1,0 +1,51 @@
+# Grpc服务
+
+这个文档介绍了如何实现Grpc服务，以及如何使用这些服务。
+
+### 先决条件
+
+需要[快速创建自己的moke-kit项目](../quickstart.md)。
+
+### 1. 实现对应Grpc的接口类`Service`.
+
+在[service.go](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L66-L69)
+中实现对应的接口,moke-kit会自动把相关接口注册到Grpc服务中。
+
+```go
+// 相关的接口声明
+type IGrpcService interface {
+RegisterWithGrpcServer(server IGrpcServer) error
+}
+
+```
+
+### 2. 封装Grpc服务为 `GrpcService`.
+
+把Grpc服务封装为一个`ParamsObject`
+类型的对象 [GrpcService](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L155-L179)。
+
+### 3. 模块化Grpc服务 `GrpcModule`.
+
+组合`GrpcService` 和它内部依赖的`ParamsObject`
+为一个[GrpcModule]((https://github.com/GStones/moke-layout/blob/main/pkg/modules/demo_module.go#L12-L17))。
+
+### 4. 注入`GrpcModule`.
+
+实现一个[Main](https://github.com/GStones/moke-layout/blob/main/cmd/demo/service/main.go#L11-L21)函数,并注入`GrpcModule`
+，然后运行,服务监听本机`:8081`端口。
+
+### 5. 访问 `GrpcService`
+
+`moke-kit`自带交互式命令行测试工具，你可以通过编译`./cmd/demo/client/main.go` 来生成一个交互式客户端。
+
+```shell
+     go build -o client.exe ./cmd/demo/client/main.go 
+     # 运行客户端,连接`localhost:8081`服务
+     ./client.exe grpc --host localhost:8081
+     # help 查看命令帮助
+```
+
+
+
+
+

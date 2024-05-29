@@ -1,0 +1,28 @@
+# 基本概念
+
+### ParamsObject
+
+`ParamsObject` 是一个依赖注入的对象参数，它由`fx.Provide`封装，可以是一个`Service`,`Settings`,`Client` 等等你需要注入的任何对象或第三方服务。
+你可以根据需要把`ParamsObject` 注入到任何需要的地方以使用它。
+
+moke-kit 提供了一些内置的`ParamsObject`，启动时会自动注入到程序中，你可以通过设置相关环境变量来控制它们的行为。
+另外还提供了一些通用型的`ParamsObject`，你可以根据需求选择性的注入到你的程序中。
+
+### Module
+
+`Module` 是一组高内聚的`ParamsObject`的集合，它由`fx.Module`封装，例如: 一个`Service`的`Module`
+,它可能包含`Service`、`Settings`、`Client`等的`ParamsObject`。
+
+### Main
+
+`Main` 是程序的入口，它由`fxmain.Main`封装，你可以在这里注入你需要的任何的`ParamsObject` 或者 `Module`
+来启动你的程序。当然你可以定义多个不同的`Main`来封装不同粒度的服务以适应不同的业务场景。比如:
+
+* 封装一个注入所有服务的`Main`方便本地开发
+* 按服务类型封装多个`Main`方便部署测试环境的单机多服务
+* 每个服务封装单独一个`Main`只注入自己的`Module`从而实现微服务化
+
+### 下一步
+
+* 创建自己的[moke-kit项目](./quickstart.md)
+
