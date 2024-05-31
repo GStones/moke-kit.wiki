@@ -1,4 +1,4 @@
-这个文档介绍了如何实现Grpc服务，以及如何使用这些服务。
+本文档介绍了如何实现Grpc服务，以及如何使用这些服务。
 
 ### 先决条件
 
@@ -8,14 +8,6 @@
 
 在[service.go](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L66-L69)
 中实现对应的接口,moke-kit会自动把相关接口注册到Grpc服务中。
-
-```go
-// 相关的接口声明
-type IGrpcService interface {
-RegisterWithGrpcServer(server IGrpcServer) error
-}
-
-```
 
 ### 2. 封装Grpc服务为 `GrpcService`.
 
@@ -43,7 +35,9 @@ RegisterWithGrpcServer(server IGrpcServer) error
      # help 查看命令帮助
 ```
 
+### 如何生成Proto文件?
 
-
-
-
+* 把相关proto文件放到 `./api` 目录下面
+* 运`buf generate` 会在`./api/gen/` 目录下生成对应的go文件,[Install buf](https://buf.build/docs/installation),如果有配置http
+  tags, 会在 `./third_party` 目录下生成对应的`swagger.json`文件。
+* 你可以通过配置 `buf` 的相关配置文件去控制如何生成`proto`文件。[详细文档](https://buf.build/docs/generate/tutorial)
