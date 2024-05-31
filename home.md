@@ -5,13 +5,13 @@
 [![Release](https://img.shields.io/github/v/release/gstones/moke-kit.svg?style=flat-square)](https://github.com/GStones/moke-kit)
 
 这个文档是 moke-kit 的使用指南，包括如何创建，如何使用内置组件等。
-如果你是新手，可以从[概念及定义](./concepts.md)开始。
+如果你是新手，可以从[概念及定义](https://github.com/GStones/moke-kit/wiki/concepts)开始。
 
 ## 目录
 
-* [概览](./overview.md)
-* [概念及定义](./concepts.md)
-* [快速开始](./quickstart.md)
-* [创建Grpc Services](services/grpc_service.md)
-* [创建Http Services](services/http_service.md)
-* [创建TCP_Services](services/tcp_service.md)
+* [概览](https://github.com/GStones/moke-kit/wiki/overview)
+* [概念及定义](https://github.com/GStones/moke-kit/wiki/concepts)
+* [快速开始](https://github.com/GStones/moke-kit/wiki/quickstart)
+* [创建Grpc Services](https://github.com/GStones/moke-kit/wiki/grpc_service)
+* [创建Http Services](https://github.com/GStones/moke-kit/wiki/http_service)
+* [创建TCP_Services](https://github.com/GStones/moke-kit/wiki/tcp_service)

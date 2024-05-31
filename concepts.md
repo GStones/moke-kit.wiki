@@ -24,5 +24,5 @@ moke-kit 提供了一些内置的`ParamsObject`，启动时会自动注入到程
 
 ### 下一步
 
-* 创建自己的[moke-kit项目](./quickstart.md)
+* 创建自己的[moke-kit项目](https://github.com/GStones/moke-kit/wiki/quickstart)
 

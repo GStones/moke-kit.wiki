@@ -9,7 +9,7 @@ moke-kit提供了一套完整的解决方案，包括主流的通讯协议(TCP/W
 
 ## 架构
 
-![moke-kit](./assets/moke-kit-diagram.drawio.png)
+![moke-kit](https://github.com/GStones/moke-kit/blob/main/assets/moke-kit-diagram.drawio.png?raw=true)
 
 ## 特性
 

@@ -1,10 +1,8 @@
-# Http服务
-
 这个文档介绍了如何实现Http服务,以及如何使用服务
 
 ### 先决条件
 
-需要[快速创建自己的moke-kit项目](../quickstart.md)。
+需要[快速创建自己的moke-kit项目](https://github.com/GStones/moke-kit/wiki/quickstart)。
 
 ### 1. 实现对应Http的接口类`Service`.
 

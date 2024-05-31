@@ -23,7 +23,7 @@ moke-kit目录遵循 https://github.com/golang-standards/project-layout 的规�
 
 
 ## 下一步
-* [创建Grpc Services](services/grpc_service.md)
-* [创建Http Services](services/http_service.md)
-* [创建TCP_Services](services/tcp_service.md)
+* [创建Grpc Services](https://github.com/GStones/moke-kit/wiki/grpc_service)
+* [创建Http Services](https://github.com/GStones/moke-kit/wiki/http_service)
+* [创建TCP_Services](https://github.com/GStones/moke-kit/wiki/tcp_service)
 
