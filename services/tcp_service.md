@@ -15,7 +15,7 @@
 
 ### 2. 封装TCP服务 `TcpService`.
 
-封装Http服务为一个`ParamsObject`
+封装TCP服务为一个`ParamsObject`
 类型的对象[TcpService](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L207-L231)。
 
 ### 3. 模块化TCP服务 `TcpModule`.
