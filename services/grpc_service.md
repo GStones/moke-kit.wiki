@@ -36,8 +36,8 @@
 ```
 
 ### 如何生成Proto文件?
-
+* [Install buf](https://buf.build/docs/installation)
 * 把相关proto文件放到 `./api` 目录下面
-* 运`buf generate` 会在`./api/gen/` 目录下生成对应的go文件,[Install buf](https://buf.build/docs/installation),如果有配置http
-  tags, 会在 `./third_party` 目录下生成对应的`swagger.json`文件。
+* 运`buf generate` 会在`./api/gen/` 目录下生成对应的go文件,如果有配置http
+tags, 会在 `./third_party` 目录下生成对应的`swagger.json`文件。
 * 你可以通过配置 `buf` 的相关配置文件去控制如何生成`proto`文件。[详细文档](https://buf.build/docs/generate/tutorial)
