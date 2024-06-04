@@ -26,7 +26,7 @@
 > 注意：`HttpModule` 依赖于`GrpcService`，所以在`HttpModule`
 > 中需要注入`GrpcService`。[为什么依赖?](https://grpc-ecosystem.github.io/grpc-gateway/)
 
-### 4. 注入`HttpModule`.
+### 4. 使用`HttpModule`.
 
 实现一个[Main](https://github.com/GStones/moke-layout/blob/main/cmd/demo/service/main.go#L11-L21)函数,并注入`HttpModule`
 ，然后运行,Http服务跟Grpc服务同时监听本机`:8081`端口。
