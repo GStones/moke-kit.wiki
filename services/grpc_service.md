@@ -19,7 +19,7 @@
 组合`GrpcService` 和它内部依赖的`ParamsObject`
 为一个[GrpcModule]((https://github.com/GStones/moke-layout/blob/main/pkg/modules/demo_module.go#L12-L17))。
 
-### 4. 注入`GrpcModule`.
+### 4. 使用`GrpcModule`.
 
 实现一个[Main](https://github.com/GStones/moke-layout/blob/main/cmd/demo/service/main.go#L11-L21)函数,并注入`GrpcModule`
 ，然后运行,服务监听本机`:8081`端口。
