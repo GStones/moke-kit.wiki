@@ -23,7 +23,7 @@
 组合`TcpService` 和它内部依赖的`ParamsObject`
 对象为一个[TcpModule](https://github.com/GStones/moke-layout/blob/main/pkg/modules/demo_module.go#L31-L35)。
 
-### 4. 注入`TcpModule`.
+### 4. 使用`TcpModule`.
 
 实现一个[Main](https://github.com/GStones/moke-layout/blob/main/cmd/demo/service/main.go#L11-L21)函数,并注入`TcpModule`
 ，然后运行,Tcp默认监听 `:8888`端口。
