@@ -9,20 +9,54 @@
 在[service.go](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L66-L69)
 中实现对应的接口,moke-kit会自动把相关接口注册到Grpc服务中。
 
+```go
+  func (s *Service) RegisterWithGrpcServer(server siface.IGrpcServer) error {   
+          pb.RegisterDemoServiceServer(server.GrpcServer(), s)   
+          return nil
+  }
+```
+
 ### 2. 封装Grpc服务为 `GrpcService`.
 
 把Grpc服务封装为一个`ParamsObject`
 类型的对象 [GrpcService](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L155-L179)。
 
+```go
+  var GrpcService = fx.Provide(
+      func(
+        // dependent other ParamsObjects
+          ...,
+      ) (out sfx.GrpcServiceResult, err error) {
+          return NewGrpcService(service), nil
+      },
+  )
+```
+
 ### 3. 模块化Grpc服务 `GrpcModule`.
 
 组合`GrpcService` 和它内部依赖的`ParamsObject`
-为一个[GrpcModule]((https://github.com/GStones/moke-layout/blob/main/pkg/modules/demo_module.go#L12-L17))。
+为一个[GrpcModule](https://github.com/GStones/moke-layout/blob/main/pkg/modules/demo_module.go#L12-L17)。
+
+```go
+    var GrpcModule = fx.Module("grpcService",
+		// other modules
+		    ...,
+            demo.GrpcService,
+    )
+
+```
 
 ### 4. 使用`GrpcModule`.
 
 实现一个[Main](https://github.com/GStones/moke-layout/blob/main/cmd/demo/service/main.go#L11-L21)函数,并注入`GrpcModule`
 ，然后运行,服务监听本机`:8081`端口。
+
+```go
+  fxmain.Main(
+      module.GrpcModule,
+  )
+```
+
 
 ### 5. 访问 `GrpcService`
 
@@ -36,8 +70,9 @@
 ```
 
 ### 如何生成Proto文件?
+
 * [Install buf](https://buf.build/docs/installation)
 * 把相关proto文件放到 `./api` 目录下面
 * 运`buf generate` 会在`./api/gen/` 目录下生成对应的go文件,如果有配置http
-tags, 会在 `./third_party` 目录下生成对应的`swagger.json`文件。
+  tags, 会在 `./third_party` 目录下生成对应的`swagger.json`文件。
 * 你可以通过配置 `buf` 的相关配置文件去控制如何生成`proto`文件。[详细文档](https://buf.build/docs/generate/tutorial)

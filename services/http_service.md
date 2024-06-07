@@ -9,6 +9,17 @@
 在[service.go](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L73-L80)
 中实现对应Http的接口,moke-kit会自动添加`grpc-gateway`服务,以中转Http请求到Grpc服务中。
 
+```go
+func (s *Service) RegisterWithGatewayServer(server siface.IGatewayServer) error {
+    return pb.RegisterDemoServiceHandlerFromEndpoint(
+                context.Background(),
+                server.GatewayRuntimeMux(),
+                server.Endpoint(),
+                server.GatewayOption(),
+            )
+}
+```
+
 [如何在proto文件中定义Http ?](https://github.com/grpc-ecosystem/grpc-gateway?tab=readme-ov-file#usage)
 
 快速使用可以参考[协议](https://github.com/GStones/moke-layout/blob/main/api/demo/demo.proto#L9-L4),执行`buf generate`

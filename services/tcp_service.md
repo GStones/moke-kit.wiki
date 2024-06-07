@@ -8,8 +8,14 @@
 
 在[service.go](https://github.com/GStones/moke-layout/blob/main/internal/services/demo/service.go#L128-L131)
 中实现对应`Zinx`的接口,`moke-kit`会自动把相关接口注册到TCP服务中。
-
 你需要在这里注册相关的`Zinx`的`Routers`，这样`Zinx`才能正确的处理请求。
+
+```go
+   func (s *Service) RegisterWithServer(server siface.IZinxServer) {
+        server.ZinxServer().AddRouter(1, s)
+        server.ZinxServer().AddRouter(2, s)
+    }
+```
 
 [什么是zinx?](https://github.com/aceld/zinx)
 

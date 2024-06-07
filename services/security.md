@@ -25,6 +25,7 @@
       type Service struct {
           utility.WithoutAuth
       }
+
   ```
 * 如果你只想忽略`Service`中指定的`Handler`,只需要在`Service`
   中注入[sfx.AuthMiddlewareParams](https://github.com/GStones/moke-kit/blob/main/server/pkg/sfx/auth_middleware.go#L12-L16)

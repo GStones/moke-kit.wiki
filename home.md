@@ -31,3 +31,9 @@
 * [DocumentStore](https://github.com/GStones/moke-kit/wiki/documentstore)
 * [Mongo_driver](https://github.com/GStones/moke-kit/wiki/mongo_driver)
 * [Gorm](https://github.com/GStones/moke-kit/wiki/gorm)
+
+### 3RD:
+
+* [Agones](https://github.com/GStones/moke-kit/wiki/agones)
+
+* [IAP](https://github.com/GStones/moke-kit/wiki/iap)
