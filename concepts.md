@@ -2,16 +2,18 @@
 
 ### ParamsObject
 
-`ParamsObject` 是一个依赖注入的对象参数，它由`fx.Provide`封装，可以是一个`Service`,`Settings`,`Client` 等等你需要注入的任何对象或第三方服务。
-你可以根据需要把`ParamsObject` 注入到任何需要的地方以使用它。
+* `ParamsObject` 是`moke-kit`的一个基本单元，它由`fx.Provide`封装，可以是一个`Service`,`Settings`,`Client`
+  等等你需要注入的任何对象或第三方服务,你可以根据需要把`ParamsObject`
+  注入到任何需要的地方以使用它,一般存在于服务的`./pkg/{name}fx`文件中。
 
-每个`ParamsObject` 都有一个`XXXParams`和`XXXResult`，`XXXParams`是`ParamsObject`的注入参数，`XXXResult`是`ParamsObject`
-的返回结果。
-你可以在任何的`ParamsObject`中注入其他的`ParamsObject` 的`XXXParams`就可以直接使用它们。前提是你需要在`Main`
-中注入初始化`ParamsObject`的`XXXResult`.
+* 每个`ParamsObject` 都有一个`XXXParams`和`XXXResult`，`XXXParams`是`ParamsObject`的注入参数，`XXXResult`是`ParamsObject`
+  的返回结果。
 
-moke-kit 提供了一些内置的`ParamsObject`，启动时会自动注入到程序中，你可以通过设置相关环境变量来控制它们的行为。
-另外还提供了一些通用型的`ParamsObject`，你可以根据需求选择性的注入到你的程序中。
+* 你可以在任何的`ParamsObject`中注入其他的`ParamsObject` 的`XXXParams`就可以直接使用它们。前提是你需要在`Main`
+  中注入初始化`ParamsObject`的`XXXResult`.
+
+* moke-kit 提供了一些内置的`ParamsObject`，启动时会自动注入到程序中，你可以通过设置相关环境变量来控制它们的行为,
+  另外还提供了一些通用型的`ParamsObject`，你可以根据需求选择性的注入到你的程序中。
 
 ### Module
 

@@ -1,12 +1,8 @@
 # moke-kit 文档
-
-如何使用 moke-kit 构建微服务/单体应用。   
 [![Go Reference](https://pkg.go.dev/badge/github.com/GStones/moke-kit.svg)](https://pkg.go.dev/github.com/GStones/moke-kit)
 [![Release](https://img.shields.io/github/v/release/gstones/moke-kit.svg?style=flat-square)](https://github.com/GStones/moke-kit)
 
-这个文档是 moke-kit 的使用指南，包括如何创建，如何使用内置组件等。
-如果你是新手，可以从[概念及定义](https://github.com/GStones/moke-kit/wiki/concepts)开始。
-
+这个文档是 moke-kit 的使用指南，包括如何创建，使用内置组件等。
 ## 目录
 
 ### [概览](https://github.com/GStones/moke-kit/wiki/overview)
